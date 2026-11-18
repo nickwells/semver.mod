@@ -4,7 +4,7 @@ import (
 	"testing"
 
 	"github.com/nickwells/semver.mod/v3/semver"
-	"github.com/nickwells/testhelper.mod/v2/testhelper"
+	"github.com/nickwells/testhelper.mod/v3/testhelper"
 )
 
 func TestLess(t *testing.T) {
@@ -133,7 +133,7 @@ func TestLess(t *testing.T) {
 			t.Log(tc.IDStr())
 			t.Logf("\t: %s", tc.a)
 			t.Logf("\t: %s", tc.b)
-			t.Errorf("\t: is less? %t should be less? %t\n",
+			t.Errorf("\t: is less? %t; should be less? %t\n",
 				isLess, tc.shouldBeLess)
 		}
 	}
